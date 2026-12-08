@@ -56,6 +56,7 @@ CREATE TABLE IF NOT EXISTS bookings (
     payment_method VARCHAR(50) DEFAULT 'Transfer Bank',
     promo_code VARCHAR(50) DEFAULT NULL,
     payment_status ENUM('Unpaid', 'Paid', 'Failed') DEFAULT 'Unpaid',
+    payment_proof VARCHAR(255) DEFAULT NULL,
     kurir_id INT NULL,
     status VARCHAR(100) DEFAULT 'Pending',
     pickup_address TEXT NOT NULL,
@@ -75,6 +76,25 @@ CREATE TABLE IF NOT EXISTS tracking_logs (
     photo_proof VARCHAR(255) DEFAULT NULL,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     FOREIGN KEY (booking_id) REFERENCES bookings(id) ON DELETE CASCADE
+);
+
+-- Damage Claims Table
+CREATE TABLE IF NOT EXISTS claims (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    booking_id INT NOT NULL,
+    user_id INT NOT NULL,
+    gear_id INT NOT NULL,
+    claim_category VARCHAR(100) NOT NULL,
+    description TEXT NOT NULL,
+    photo_proof VARCHAR(255) NOT NULL,
+    status ENUM('Pending', 'Under Review', 'Approved', 'Rejected') DEFAULT 'Pending',
+    admin_notes TEXT NULL,
+    resolution TEXT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    FOREIGN KEY (booking_id) REFERENCES bookings(id) ON DELETE CASCADE,
+    FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
+    FOREIGN KEY (gear_id) REFERENCES gears(id) ON DELETE CASCADE
 );
 
 -- Dummy Data for Users (Password: 123456 -> hashed with bcrypt)

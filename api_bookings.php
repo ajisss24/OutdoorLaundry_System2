@@ -45,7 +45,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['action']) && $_POST['a
     $stmt = $pdo->prepare("INSERT INTO tracking_logs (booking_id, status, description) VALUES (?, 'Pending', 'Pesanan dibuat dan menunggu validasi')");
     $stmt->execute([$booking_id]);
 
-    header("Location: dashboard_customer.php");
+    header("Location: dashboard_customer.php?success=order_created&order_id=" . $booking_id);
     exit;
 }
 ?>

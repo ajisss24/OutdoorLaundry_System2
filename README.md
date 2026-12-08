@@ -18,20 +18,24 @@ Aplikasi web manajemen laundry khusus peralatan outdoor (carrier, tenda, sleepin
 
 ### 👤 Customer Dashboard & Otentikasi
 - **Autentikasi Aman & Reset Password**: Registrasi, login dengan enkripsi bcrypt, serta fitur pemulihan kata sandi (Lupa Password) berbasis token aman dengan batas waktu kedaluwarsa.
-- **Manajemen Gear**: Pendataan perlengkapan outdoor milik pengguna.
+- **Manajemen Gear (CRUD Lengkap)**: Pendataan perlengkapan outdoor milik pengguna dengan dukungan Tambah (Single & Batch), Edit, dan Hapus gear secara aman.
 - **Smart Booking**: Pemesanan laundry dengan jadwal penjemputan (*Pickup Time Range*).
-- **Real-time Tracking**: Melacak status pencucian dari Pending hingga Selesai.
-- **Penyederhanaan Pembayaran**: Mendukung Transfer Bank dan Tunai (COD).
+- **Real-time Tracking & Bukti Kurir**: Melacak status pencucian dari Pending hingga Selesai dengan stepper visual serta foto bukti kerja kurir.
+- **Metode Pembayaran Lengkap & Bukti Transfer**: Mendukung QRIS (Standar Nasional), Transfer Bank (BCA / Mandiri), dan Tunai (COD) disertai fitur unggah struk bukti transaksi.
+- **Cetak Invoice Digital / Resi**: Nota transaksi resmi berformat rapi dan ramah cetak (A4 / thermal / PDF).
 
 ### 👨‍💼 Admin Dashboard
-- **Manajemen Pesanan**: Validasi pembayaran dan penugasan kurir.
+- **Manajemen Pesanan & Review Bukti**: Validasi atau penolakan bukti pembayaran customer (QRIS / Transfer Bank) dengan modal pratinjau bukti struk.
+- **Manajemen Penugasan**: Penugasan pesanan ke kurir aktif.
 - **Manajemen Layanan**: Fitur edit harga treatment secara langsung.
 - **Manajemen User**: Pengaturan status keaktifan kurir (Aktif/Libur).
 - **Statistik**: Monitoring pendapatan dan total pesanan.
 
 ### 🚚 Kurir Dashboard
-- **Task Management**: Daftar tugas penjemputan dan pengantaran.
-- **Bukti Kerja**: Upload foto bukti setelah barang dijemput atau diantar.
+- **Task Management**: Daftar tugas penjemputan dan pengantaran terpisah.
+- **Integrasi WhatsApp Cepat**: Tombol langsung untuk menghubungi customer via WhatsApp dengan pesan otomatis (*one-click chat*).
+- **Navigasi & Cetak Resi**: Akses rute Google Maps dan resi penjemputan secara instan.
+- **Bukti Kerja**: Upload foto bukti kerja (jemput dan antar) langsung dari lapangan.
 
 ## 🔄 Alur Penggunaan (Workflow)
 

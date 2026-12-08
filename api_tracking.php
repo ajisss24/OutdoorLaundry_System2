@@ -48,6 +48,9 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             $ext = strtolower(pathinfo($filename, PATHINFO_EXTENSION));
             
             if (in_array($ext, $allowed)) {
+                if (!is_dir('uploads')) {
+                    mkdir('uploads', 0755, true);
+                }
                 $new_filename = uniqid('proof_') . '.' . $ext;
                 $destination = 'uploads/' . $new_filename;
                 

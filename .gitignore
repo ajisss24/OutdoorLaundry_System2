@@ -1,5 +1,9 @@
 # Dependencies
 /vendor/
+/node_modules/
+
+# Scratch / temporary scripts
+/scratch/
 
 # Sensitif / Kredensial Pribadi (Password, SMTP, Token)
 mail_config.php

@@ -1,0 +1,27 @@
+{
+  "name": "outdoorlaundry-main",
+  "version": "1.0.0",
+  "description": "Aplikasi web manajemen laundry khusus peralatan outdoor (carrier, tenda, sleeping bag, dll) dengan desain premium dan state-of-the-art.",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ajisss24/OutdoorLaundry_System.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ajisss24/OutdoorLaundry_System/issues"
+  },
+  "homepage": "https://github.com/ajisss24/OutdoorLaundry_System#readme",
+  "devDependencies": {
+    "cypress": "^16.5.0"
+  }
+}
